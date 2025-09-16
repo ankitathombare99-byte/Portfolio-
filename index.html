@@ -3,93 +3,188 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ankita | Portfolio</title>
+  <title>My Portfolio</title>
   <style>
+    /* General */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      background: #f9f9f9;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #fce4ec);
       color: #333;
+      scroll-behavior: smooth;
     }
+
+    /* Header */
     header {
-      background: #333;
-      color: #fff;
-      padding: 20px;
+      background: linear-gradient(90deg, #4CAF50, #009688);
+      color: white;
+      padding: 50px 20px;
       text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* Nav */
+    nav {
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
     nav a {
-      color: #fff;
       margin: 0 15px;
       text-decoration: none;
+      color: #009688;
+      font-weight: bold;
+      transition: color 0.3s;
     }
+    nav a:hover {
+      color: #e91e63;
+    }
+
+    /* Sections */
     section {
-      padding: 40px;
-      max-width: 900px;
+      padding: 60px 20px;
+      max-width: 1000px;
       margin: auto;
+      animation: fadeUp 1.5s ease;
     }
     h2 {
-      color: #444;
+      text-align: center;
+      color: #009688;
+      margin-bottom: 30px;
+      font-size: 2rem;
     }
+
+    /* Projects */
     .projects {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
     }
     .card {
-      background: #fff;
+      background: white;
       padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
     }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #e91e63;
+    }
+
+    /* Contact */
+    #contact p {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    #contact a {
+      color: #009688;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    #contact a:hover {
+      color: #e91e63;
+    }
+
+    /* Footer */
     footer {
       text-align: center;
+      padding: 20px;
       background: #333;
-      color: #fff;
-      padding: 15px;
-      margin-top: 20px;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Button style */
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #009688;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e91e63;
     }
   </style>
 </head>
 <body>
-
   <header>
-    <h1>Hi, I'm Ankita 👩‍💻</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <h1>🌸 Welcome to My Portfolio 🌸</h1>
+    <p>Hello, I am <b>Ankita Thombare</b> 👩‍💻<br> Diploma Computer Engineering Student</p>
   </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
   <section id="about">
     <h2>About Me</h2>
-    <p>I am Ankita, a Diploma student in Computer Engineering.  
-       I love learning web development and creating projects.</p>
+    <p style="text-align: center; font-size: 1.1rem;">
+      I am passionate about <b>coding</b>, <b>web designing</b>, and exploring <b>modern technologies</b>.  
+      This portfolio highlights my journey and the projects I have worked on.
+    </p>
   </section>
 
   <section id="projects">
     <h2>My Projects</h2>
     <div class="projects">
       <div class="card">
-        <h3>First Project</h3>
-        <p>My first HTML project hosted on GitHub Pages.</p>
-        <a href="https://ankitathombare99-byte.github.io/First-project/" target="_blank">View Project</a>
+        <h3>📝 To-Do List App</h3>
+        <p>A Python Tkinter app to manage daily tasks efficiently.</p>
+        <a href="#" class="btn">View Project</a>
       </div>
-      <!-- आणखी projects नंतर add करू शकतेस -->
+      <div class="card">
+        <h3>🎓 Student Attendance System</h3>
+        <p>A web-based project for managing student attendance records.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>🥤 Online Juice Store</h3>
+        <p>An HTML, CSS & JS website to order juices online.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
     </div>
   </section>
 
   <section id="contact">
     <h2>Contact Me</h2>
-    <p>Email: yourmail@example.com</p>
+    <p>Email: <a href="mailto:thombareankita86@gmail.com">thombareankita86@gmail.com</a></p>
     <p>GitHub: <a href="https://github.com/ankitathombare99-byte" target="_blank">ankitathombare99-byte</a></p>
   </section>
 
   <footer>
-    <p>© 2025 Ankita | Portfolio</p>
+    <p>© 2025 Ankita Thombare | Designed with ❤️</p>
   </footer>
-
 </body>
-</html>
+      </html>
